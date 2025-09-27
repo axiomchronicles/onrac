@@ -1,0 +1,26 @@
+# ISO build outputs
+/out/
+/work/
+/tmp/
+/airootfs/etc/skel/.cache/
+/airootfs/usr/src/
+
+# Package build artifacts
+*.pkg.tar.zst
+*.tar.zst
+*.pkg.tar.zst.sig
+*.sig
+*.iso
+
+# Logs
+*.log
+*.tmp
+
+# Vim / IDE
+*.swp
+*.swo
+*.swn
+*.DS_Store
+.idea/
+.vscode/
+*.bak
